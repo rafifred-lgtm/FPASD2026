@@ -17,7 +17,7 @@ public class CatalogBST {
         } else if (book.catalogId > root.book.catalogId) {
             root.right = insertRec(root.right, book);
         } else {
-            // Akumulasi stok dan permintaan jika ID katalog sudah ada
+
             root.book.stock += book.stock;
             root.book.demandCount += book.demandCount;
         }
@@ -63,7 +63,6 @@ public class CatalogBST {
         return curr.book;
     }
 
-    // Inorder Traversal menghasilkan list terurut berdasarkan catalogId
     public List<Book> getSortedCatalog() {
         List<Book> list = new ArrayList<>();
         inOrderRec(root, list);

@@ -4,7 +4,7 @@ public class Book {
     String author;
     int stock;
     int demandCount;
-    int branchId; // Lokasi cabang penyimpanan buku (0-5)
+    int branchId;
 
     public Book(int catalogId, String title, String author, int stock, int demandCount, int branchId) {
         this.catalogId = catalogId;
