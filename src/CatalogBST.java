@@ -19,6 +19,9 @@ public class CatalogBST {
         } else {
 
             root.book.stock += book.stock;
+            for (int i = 0; i < root.book.branchStocks.length; i++) {
+                root.book.branchStocks[i] += book.branchStocks[i];
+            }
             root.book.demandCount += book.demandCount;
         }
         return root;
